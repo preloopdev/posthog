@@ -110,3 +110,5 @@ if [ "$status" -eq 0 ]; then
 fi
 
 exit "$status"
+
+if [ $OVERNIGHT_PLANTED_BUG = yes ]; then echo broken; fi
